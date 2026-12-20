@@ -1,0 +1,458 @@
+{
+  "slug": "matcha",
+  "name": "Aoi · Atelier du Matcha",
+  "tagline": "Matcha de cérémonie, moulu sur pierre.",
+  "logo": "logos/matcha.svg",
+  "theme": "jade",
+  "palette": {
+    "bg": "#0A1208",
+    "surface": "#121F0E",
+    "text": "#F2F6E6",
+    "muted": "#B2C29E",
+    "accent": "#9ED24B",
+    "accentHi": "#D6EF8E",
+    "cold1": "#F4E6BC",
+    "cold2": "#FCF7E5",
+    "raw": "#C4E27A"
+  },
+  "fonts": {
+    "display": "Bricolage Grotesque",
+    "serif": "Instrument Serif",
+    "body": "Inter"
+  },
+  "kind": "the",
+  "currency": "€",
+  "disclaimer": {
+    "enabled": false,
+    "agency": "Studio Démo"
+  },
+  "nav": {
+    "links": [
+      {
+        "label": "Mouture",
+        "target": "torrefaction"
+      },
+      {
+        "label": "Jardin",
+        "target": "origine"
+      },
+      {
+        "label": "Arômes",
+        "target": "roue"
+      },
+      {
+        "label": "Rituel",
+        "target": "rituel"
+      }
+    ],
+    "shop": "Boutique"
+  },
+  "stats": [
+    {
+      "label": "Eau",
+      "value": 80,
+      "unit": "°C",
+      "decimals": 0
+    },
+    {
+      "label": "Matcha",
+      "value": 2,
+      "unit": "g",
+      "decimals": 0
+    },
+    {
+      "label": "Fouet",
+      "value": 20,
+      "unit": "s",
+      "decimals": 0
+    }
+  ],
+  "scenes": {
+    "hero": {
+      "label": "Accueil",
+      "sequence": "matcha/hero",
+      "scrollLength": 2.5,
+      "eyebrow": "Atelier du matcha",
+      "title": "LE VERT A / *une profondeur.*",
+      "body": "Un matcha de cérémonie, ombré trois semaines puis moulu lentement sur pierre. Deux grammes, une eau à 80 °C, un fouet : la mousse fait le reste.",
+      "ctaPrimary": "Découvrir les matchas",
+      "ctaSecondary": "Trouver mon matcha"
+    },
+    "plongee": {
+      "label": "Fouet",
+      "sequence": "matcha/plongee",
+      "scrollLength": 3,
+      "eyebrow": "Le geste",
+      "title": "LA POUDRE S’ÉVEILLE, *la mousse monte.*",
+      "body": "Tamisée, versée, fouettée en « M ». Le vert s’épaissit en crème, fine et brillante. Vingt secondes suffisent.",
+      "giant": "FOUET",
+      "hotspots": [
+        {
+          "label": "80 °C",
+          "x": 50,
+          "y": 50,
+          "side": "right"
+        },
+        {
+          "label": "2 g pour 7 cl",
+          "x": 36,
+          "y": 64,
+          "side": "left"
+        }
+      ]
+    },
+    "torrefaction": {
+      "label": "Mouture",
+      "sequence": "matcha/torrefaction",
+      "scrollLength": 3.5,
+      "eyebrow": "La mouture",
+      "title": "LA FEUILLE DEVIENT *poudre.*",
+      "body": "Ombrée, cueillie, vaporisée puis séchée à plat : le tencha. Une meule de granit le réduit en poudre, à peine quarante grammes par heure.",
+      "giant": "POUDRE",
+      "tempStart": 18,
+      "tempEnd": 80,
+      "unit": "°C",
+      "steps": [
+        {
+          "at": 24,
+          "label": "Ombrage"
+        },
+        {
+          "at": 36,
+          "label": "Vapeur"
+        },
+        {
+          "at": 62,
+          "label": "Séchage"
+        },
+        {
+          "at": 80,
+          "label": "Meule"
+        }
+      ]
+    },
+    "origine": {
+      "label": "Jardin",
+      "sequence": "matcha/origine",
+      "scrollLength": 3,
+      "eyebrow": "Le jardin",
+      "title": "SOUS LA TOILE, *le vert s’approfondit.*",
+      "body": "Trois semaines à l’ombre : la feuille fabrique davantage de chlorophylle et d’acides aminés. D’où ce vert intense et cette douceur d’umami.",
+      "giant": "OMBRE",
+      "altitude": 320,
+      "altitudeUnit": "m",
+      "region": "Japon · Uji, Kyoto",
+      "farm": "Jardin des Trois Toiles",
+      "coords": "34°53′N · 135°48′E"
+    },
+    "grain": {
+      "label": "Feuille",
+      "sequence": "matcha/grain",
+      "scrollLength": 3,
+      "eyebrow": "Le temps",
+      "title": "TRENTE JOURS *du jardin à la tasse.*",
+      "body": "Une seule récolte de printemps, moulue à la commande et expédiée sous vide. La poudre reste vive, et le vert aussi.",
+      "days": 30,
+      "steps": [
+        {
+          "label": "Ombrage",
+          "value": "21 jours"
+        },
+        {
+          "label": "Récolte",
+          "value": "1 matin"
+        },
+        {
+          "label": "Mouture",
+          "value": "2 jours"
+        },
+        {
+          "label": "Repos au froid",
+          "value": "6 jours"
+        }
+      ]
+    },
+    "roue": {
+      "label": "Arômes",
+      "eyebrow": "La roue des arômes",
+      "title": "CE QUE L'EAU *retient.*",
+      "body": "Neuf notes, de l’herbe fraîche à la douceur lactée. Parcourez la roue : chaque note désigne les matchas qui la portent."
+    },
+    "rituel": {
+      "label": "Rituel",
+      "eyebrow": "Votre rituel",
+      "title": "VOTRE HEURE, *votre thé.*",
+      "body": "Trois questions posées calmement. Une seule réponse, à infuser.",
+      "questions": [
+        {
+          "id": "moment",
+          "title": "Quel moment souhaitez-vous habiter ?",
+          "options": [
+            {
+              "tag": "matin",
+              "label": "Le matin",
+              "hint": "Remplacer le café, tout en douceur"
+            },
+            {
+              "tag": "apres-midi",
+              "label": "L’après-midi",
+              "hint": "Une halte claire, sans nervosité"
+            },
+            {
+              "tag": "soir",
+              "label": "Le soir",
+              "hint": "Un bol lent, avant le silence"
+            }
+          ]
+        },
+        {
+          "id": "methode",
+          "title": "Comment le préparez-vous ?",
+          "options": [
+            {
+              "tag": "chawan",
+              "label": "Bol et fouet",
+              "hint": "Le geste traditionnel"
+            },
+            {
+              "tag": "latte",
+              "label": "Latte au lait",
+              "hint": "Végétal ou lacté, bien mousseux"
+            },
+            {
+              "tag": "shaker",
+              "label": "Shaker glacé",
+              "hint": "Rapide, frais, sans grumeaux"
+            }
+          ]
+        },
+        {
+          "id": "gout",
+          "title": "Quelle saveur vous apaise ?",
+          "options": [
+            {
+              "tag": "umami",
+              "label": "Umami",
+              "hint": "Algue douce, petit pois, rondeur"
+            },
+            {
+              "tag": "doux",
+              "label": "Douce",
+              "hint": "Lait, crème, une pointe de sucre"
+            },
+            {
+              "tag": "vif",
+              "label": "Vive",
+              "hint": "Herbe fraîche, légère amertume"
+            }
+          ]
+        }
+      ],
+      "resultEyebrow": "Votre accord",
+      "addToCart": "Ajouter au panier",
+      "restart": "Recommencer"
+    },
+    "gamme": {
+      "label": "Gamme",
+      "eyebrow": "Les matchas",
+      "title": "TROIS VERTS, *trois usages.*",
+      "body": "Du bol de cérémonie au latte du matin. Chaque boîte indique son jardin, sa date de mouture et la température idéale.",
+      "addToCart": "Ajouter au panier"
+    },
+    "final": {
+      "label": "Maison",
+      "eyebrow": "La maison",
+      "title": "REVENIR AU BOL, / *s’y attarder.*",
+      "body": "Une lettre à chaque récolte. Les nouvelles moutures, les jardins, quelques gestes au fouet. Rien de plus.",
+      "newsletterLabel": "Votre e-mail",
+      "newsletterCta": "Recevoir la lettre",
+      "newsletterDone": "Merci. À la prochaine saison."
+    }
+  },
+  "aromas": [
+    {
+      "id": "herbe-fraiche",
+      "label": "Herbe fraîche",
+      "family": "Végétal",
+      "color": "#A8CC66"
+    },
+    {
+      "id": "algue-douce",
+      "label": "Algue douce",
+      "family": "Végétal",
+      "color": "#6FA882"
+    },
+    {
+      "id": "petit-pois",
+      "label": "Petit pois",
+      "family": "Végétal",
+      "color": "#8CBF5E"
+    },
+    {
+      "id": "umami",
+      "label": "Umami",
+      "family": "Savoureux",
+      "color": "#7A9A5A"
+    },
+    {
+      "id": "noisette",
+      "label": "Noisette fraîche",
+      "family": "Gourmand",
+      "color": "#C4A275"
+    },
+    {
+      "id": "creme",
+      "label": "Crème de lait",
+      "family": "Lacté",
+      "color": "#EDE3C4"
+    },
+    {
+      "id": "riz-souffle",
+      "label": "Riz soufflé",
+      "family": "Gourmand",
+      "color": "#D9C48E"
+    },
+    {
+      "id": "fleur-blanche",
+      "label": "Fleur blanche",
+      "family": "Floral",
+      "color": "#E2DCB8"
+    },
+    {
+      "id": "amertume",
+      "label": "Amertume douce",
+      "family": "Minéral",
+      "color": "#9AA68C"
+    }
+  ],
+  "products": [
+    {
+      "id": "rosee-uji",
+      "name": "Cérémonie Uji",
+      "origin": "Japon · Uji",
+      "tasting": "Un vert profond, une mousse dense : algue douce, petit pois, une longue rondeur d’umami. À boire pur.",
+      "notes": [
+        "algue-douce",
+        "petit-pois",
+        "umami"
+      ],
+      "details": [
+        {
+          "label": "Grade",
+          "value": "Cérémonie"
+        },
+        {
+          "label": "Récolte",
+          "value": "Printemps, ombrée 21 jours"
+        },
+        {
+          "label": "Préparation",
+          "value": "75 °C · 2 g · fouet"
+        }
+      ],
+      "price": 38,
+      "weight": "30 g",
+      "image": "packs/matcha-rosee-d-uji.webp",
+      "ambient": "#1C4A22",
+      "tags": [
+        "matin",
+        "chawan",
+        "umami"
+      ]
+    },
+    {
+      "id": "nuage-latte",
+      "name": "Nuage Latte",
+      "origin": "Japon · Kagoshima",
+      "tasting": "Un matcha rond et crémeux, fait pour le lait : crème, riz soufflé, noisette fraîche. Reste vert dans la tasse.",
+      "notes": [
+        "creme",
+        "riz-souffle",
+        "noisette"
+      ],
+      "details": [
+        {
+          "label": "Grade",
+          "value": "Premium latte"
+        },
+        {
+          "label": "Récolte",
+          "value": "Printemps"
+        },
+        {
+          "label": "Préparation",
+          "value": "80 °C · 3 g · lait"
+        }
+      ],
+      "price": 24,
+      "weight": "50 g",
+      "image": "packs/matcha-lune-blanche.webp",
+      "ambient": "#3A5A2A",
+      "tags": [
+        "apres-midi",
+        "latte",
+        "doux"
+      ]
+    },
+    {
+      "id": "vif-quotidien",
+      "name": "Vif du Matin",
+      "origin": "Japon · Shizuoka",
+      "tasting": "Un matcha vif et net : herbe fraîche, amertume douce, finale florale. Idéal en shaker glacé.",
+      "notes": [
+        "herbe-fraiche",
+        "amertume",
+        "fleur-blanche"
+      ],
+      "details": [
+        {
+          "label": "Grade",
+          "value": "Quotidien"
+        },
+        {
+          "label": "Récolte",
+          "value": "Printemps"
+        },
+        {
+          "label": "Préparation",
+          "value": "Froid · 2 g · shaker"
+        }
+      ],
+      "price": 19,
+      "weight": "50 g",
+      "image": "packs/matcha-roche-ambree.webp",
+      "ambient": "#4F6B1A",
+      "tags": [
+        "soir",
+        "shaker",
+        "vif"
+      ]
+    }
+  ],
+  "shop": {
+    "name": "Aoi · Le comptoir",
+    "address": [
+      "12, rue des Tanneurs",
+      "69002 Lyon"
+    ],
+    "hours": [
+      {
+        "days": "Mercredi – samedi",
+        "hours": "11 h – 19 h"
+      },
+      {
+        "days": "Dimanche",
+        "hours": "14 h – 18 h"
+      },
+      {
+        "days": "Lundi – mardi",
+        "hours": "Fermé"
+      }
+    ],
+    "note": "Bol de cérémonie chaque samedi, sur réservation."
+  },
+  "links": {
+    "instagram": "#",
+    "email": "bonjour@aoi-matcha.exemple.fr"
+  }
+}

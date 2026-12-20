@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 48" fill="none" role="img" aria-label="Aoi · Atelier du Matcha">
+  <g stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M22 41C9.5 33.5 8.5 17 23.5 5c12 12.5 11.5 28.5-1.5 36z" stroke-width="1.1"/>
+    <path d="M22.3 41c-.6-10.5-.2-22 1.1-35" stroke-width=".8"/>
+    <path d="M22.3 31.5c3.3-1.8 5.8-4.3 7.6-7.6M22.5 23.5c2.5-1.5 4.4-3.5 5.8-6.1M22.1 34.5c-3-1.6-5.3-3.9-6.9-6.8M22.3 26.5c-2.4-1.4-4.2-3.3-5.5-5.7" stroke-width=".6"/>
+    <path d="M3 43.5c4.5-2.2 8.5-2.2 13 0s8.5 2.2 13 0 8.5-2.2 13 0" stroke-width=".9"/>
+  </g>
+  <g fill="currentColor" font-family="'Instrument Serif','Cormorant Garamond',Georgia,'Times New Roman',serif">
+    <text x="134" y="30.5" text-anchor="middle" font-size="19" letter-spacing=".8">AOI <tspan font-style="italic" font-size="18">·</tspan> MATCHA</text>
+  </g>
+  <path d="M54 39.5h160" stroke="currentColor" stroke-width=".5"/>
+  <text x="134" y="46.5" fill="currentColor" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="4.6" letter-spacing="2.6" text-anchor="middle">ATELIER DU MATCHA</text>
+</svg>
