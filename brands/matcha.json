@@ -71,7 +71,7 @@
     "hero": {
       "label": "Accueil",
       "sequence": "matcha/hero",
-      "scrollLength": 0.5,
+      "scrollLength": 0.6,
       "eyebrow": "Atelier du matcha",
       "title": "LE VERT A / *une profondeur.*",
       "body": "Un matcha de cérémonie, ombré trois semaines puis moulu lentement sur pierre. Deux grammes, une eau à 80 °C, un fouet : la mousse fait le reste.",
@@ -81,7 +81,7 @@
     "plongee": {
       "label": "Fouet",
       "sequence": "matcha/plongee",
-      "scrollLength": 0.8,
+      "scrollLength": 0.9,
       "eyebrow": "Le geste",
       "title": "LA POUDRE S’ÉVEILLE, *la mousse monte.*",
       "body": "Tamisée, versée, fouettée en « M ». Le vert s’épaissit en crème, fine et brillante. Vingt secondes suffisent.",
@@ -104,7 +104,7 @@
     "torrefaction": {
       "label": "Mouture",
       "sequence": "matcha/torrefaction",
-      "scrollLength": 0.9,
+      "scrollLength": 1.05,
       "eyebrow": "La mouture",
       "title": "LA FEUILLE DEVIENT *poudre.*",
       "body": "Ombrée, cueillie, vaporisée puis séchée à plat : le tencha. Une meule de granit le réduit en poudre, à peine quarante grammes par heure.",
@@ -134,7 +134,7 @@
     "origine": {
       "label": "Jardin",
       "sequence": "matcha/origine",
-      "scrollLength": 0.8,
+      "scrollLength": 0.9,
       "eyebrow": "Le jardin",
       "title": "SOUS LA TOILE, *le vert s’approfondit.*",
       "body": "Trois semaines à l’ombre : la feuille fabrique davantage de chlorophylle et d’acides aminés. D’où ce vert intense et cette douceur d’umami.",
@@ -148,7 +148,7 @@
     "grain": {
       "label": "Feuille",
       "sequence": "matcha/grain",
-      "scrollLength": 0.8,
+      "scrollLength": 0.9,
       "eyebrow": "Le temps",
       "title": "TRENTE JOURS *du jardin à la tasse.*",
       "body": "Une seule récolte de printemps, moulue à la commande et expédiée sous vide. La poudre reste vive, et le vert aussi.",
