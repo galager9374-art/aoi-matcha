@@ -1,26 +1,26 @@
 {
   "matcha/hero": {
-    "desktop": 150,
+    "desktop": 120,
     "mobile": 75,
     "placeholder": false
   },
   "matcha/plongee": {
-    "desktop": 150,
+    "desktop": 120,
     "mobile": 75,
     "placeholder": false
   },
   "matcha/origine": {
-    "desktop": 150,
+    "desktop": 120,
     "mobile": 75,
     "placeholder": false
   },
   "matcha/torrefaction": {
-    "desktop": 150,
+    "desktop": 120,
     "mobile": 75,
     "placeholder": false
   },
   "matcha/grain": {
-    "desktop": 150,
+    "desktop": 120,
     "mobile": 75,
     "placeholder": false
   }
